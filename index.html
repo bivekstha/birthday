@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1eb">
+  <title>Happy Birthday Denisha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked no-labels">
+  <!-- Countdown intro screen -->
+  <div class="dec13-intro" id="dec13Intro" aria-label="13th December 2026 countdown intro">
+    <div class="dec13-backdrop">
+      <img class="dec13-bg-photo" src="assetbook/cover.jpg" alt="" aria-hidden="true">
+      <div class="dec13-bg-veil"></div>
+    </div>
+    <div class="dec13-content">
+      <p class="dec13-bday">HAPPY 19TH BIRTHDAY DENISHA LOVE</p>
+      <h1 class="dec13-date">13TH DECEMBER 2026</h1>
+      <div class="dec13-countdown" id="dec13Countdown" aria-live="polite">
+        <div class="cd-box"><span id="cdDays">00</span><small>DAYS</small></div>
+        <div class="cd-box"><span id="cdHours">00</span><small>HRS</small></div>
+        <div class="cd-box"><span id="cdMins">00</span><small>MIN</small></div>
+        <div class="cd-box"><span id="cdSecs">00</span><small>SEC</small></div>
+      </div>
+      <button class="dec13-skip" id="dec13Skip" type="button">Enter now &#8599;</button>
+    </div>
+  </div>
+
+  <div class="grain"></div>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Redesigned Front / Welcome Screen -->
+  <section class="welcome-screen" id="welcomeScreen">
+    <div class="welcome-orbit orbit-one"></div>
+    <div class="welcome-orbit orbit-two"></div>
+    <div class="welcome-layout">
+      <div class="welcome-content">
+        <div class="tiny-label"><span>&#10022;</span> 13 DECEMBER 2026 &bull; <span>&#10022;</span></div>
+        <p class="welcome-pre">Celebrating nineteen radiant years of</p>
+        <h1>Happy Birthday,<br><em>Denisha.</em></h1>
+        <p class="welcome-copy">Golden afternoons, warm laughter, keepsake pages, and every soft memory gathered for your nineteenth year.</p>
+        <button class="enter-btn" id="enterBtn">Open your edition <span>&#8599;</span></button>
+        <div class="welcome-foot">DECEMBER 13 &bull;</div>
+      </div>
+      <div class="welcome-cover-frame" aria-hidden="true">
+        <div class="welcome-cover-card">
+          <div class="welcome-cover-badge">VOL. 19 &bull; DEC 13</div>
+          <div class="welcome-cover-photo">
+            <img src="assetbook/cover.jpg" alt="Denisha Birthday Cover">
+          </div>
+          <div class="welcome-cover-caption">
+            <span>The Nineteen Issue</span>
+            <b>Bhuntuluu</b>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="welcome-spark spark-a">&#10023;</div>
+    <div class="welcome-spark spark-b">&hearts;</div>
+  </section>
+
+  <nav class="nav">
+    <a class="brand" href="#home">for denisha <span>&hearts;</span></a>
+    <div class="nav-right">
+      <a href="#memories">memories</a>
+      <a href="#cake">nineteen</a>
+      <a href="#film">camera</a>
+      <a href="#lovebook">love book</a>
+      <a href="#letter">a note</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+  </nav>
+
+  <main id="mainContent">
+    <section class="hero" id="home">
+      <div class="hero-orb"></div>
+      <div class="eyebrow"><span>&#10022;</span> 13 DECEMBER 2026 &bull; YOUR MOMENT <span>&#10022;</span></div>
+      <p class="hero-small">To the girl who makes life a little more beautiful</p>
+      <h2>Today is all<br>about <em>you.</em></h2>
+      <p class="hero-copy">May your day be filled with soft moments, loud laughter, beautiful surprises, and all the love your heart can hold.</p>
+      <a class="scroll-cue" href="#memories"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+      <div class="hero-side-note">13 DECEMBER 2026 &mdash; NINETEENTH BIRTHDAY</div>
+      <div class="hero-sticker">made<br>for you <b>&hearts;</b></div>
+      <div class="hero-card hc-1"><div class="hc-in"><div class="hc-photo photo-a"><img data-slot="5" src="assets/img5.jpg" alt=""></div><span>sunny days</span></div></div>
+      <div class="hero-card hc-2"><div class="hc-in"><div class="hc-photo photo-b"><img data-slot="6" src="assets/img6.jpg" alt=""></div><span>us &hearts;</span></div></div>
+      <div class="hero-card hc-3"><div class="hc-in"><div class="hc-photo photo-c"><img data-slot="7" src="assets/img7.jpg" alt=""></div><span>smile!</span></div></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Happy Birthday Denisha</span><i>&#10022;</i><span>Make a wish</span><i>&hearts;</i><span>Today is yours</span><i>&#10047;</i><span>Shine on</span><i>&#10023;</i>
+        <span>Happy Birthday Bhunti</span><i>&#10022;</i><span>Make a wish</span><i>&hearts;</i><span>Today is yours</span><i>&#10047;</i><span>Shine on</span><i>&#10023;</i>
+        <span>Happy Birthday Denisha</span><i>&#10022;</i><span>Make a wish</span><i>&hearts;</i><span>Today is yours</span><i>&#10047;</i><span>Shine on</span><i>&#10023;</i>
+        <span>Happy Birthday Bhunti</span><i>&#10022;</i><span>Make a wish</span><i>&hearts;</i><span>Today is yours</span><i>&#10047;</i><span>Shine on</span><i>&#10023;</i>
+      </div>
+    </div>
+
+    <section class="editorial-cover-section section" id="cover-edition">
+      <div class="section-top reveal">
+        <span class="section-kicker">00 / COVER EDITION</span>
+        <span class="section-index">DECEMBER 2026 &bull; 19TH EDITION</span>
+      </div>
+      <div class="editorial-cover-layout">
+        <div class="editorial-cover-copy reveal">
+          <span class="editorial-pill">&#10022; BIRTHDAY COVER</span>
+          <h2>The <em>Nineteen</em><br>Cover Story.</h2>
+          <p>Celebrating Denisha Shahi&mdash;capturing the warmth, grace, and golden glow of turning nineteen.</p>
+          <div class="editorial-meta-row">
+            <div><small>ISSUE</small><b>Vol. 19 &mdash; Dec 13</b></div>
+            <div><small>FEATURE</small><b>Star of the Moment</b></div>
+          </div>
+        </div>
+
+        <div class="editorial-mag-stage reveal" id="magStage">
+          <div class="editorial-mag-card" id="magCard">
+            <div class="mag-foil-sheen" aria-hidden="true"></div>
+            <img src="assetbook/mainImg.png" alt="December 19th Edition featuring Denisha Shahi" loading="eager">
+            <span class="mag-edge-highlight" aria-hidden="true"></span>
+          </div>
+          <div class="mag-floor-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-top reveal">
+        <span class="section-kicker">01 / THE LITTLE THINGS</span>
+        <span class="section-index">A COLLECTION OF YOU</span>
+      </div>
+      <div class="section-heading reveal">
+        <h2>Life looks lovely<br><em>in your frames.</em></h2>
+        <p>Every picture holds a feeling, playing through the moments that make your days shine.</p>
+      </div>
+
+      <div class="slideshow-shell reveal">
+        <div class="slide-stage" id="slideStage">
+          <article class="polaroid slide active" data-caption="A moment to keep forever">
+            <div class="polaroid-image photo-a"><img data-slot="1" src="assets/img1.jpg" alt="Photo 1"></div>
+            <p>the lovely little things</p>
+          </article>
+          <article class="polaroid slide" data-caption="A smile worth remembering">
+            <div class="polaroid-image photo-b"><img data-slot="2" src="assets/img2.jpg" alt="Photo 2"></div>
+            <p>your kind of sunshine</p>
+          </article>
+          <article class="polaroid slide" data-caption="One for the memory book">
+            <div class="polaroid-image photo-c"><img data-slot="3" src="assets/img3.jpg" alt="Photo 3"></div>
+            <p>favourite days, favourite you</p>
+          </article>
+          <article class="polaroid slide" data-caption="And many more beautiful days ahead">
+            <div class="polaroid-image photo-d"><img data-slot="4" src="assets/img4.jpg" alt="Photo 4"></div>
+            <p>to many more chapters</p>
+          </article>
+        </div>
+        <div class="slide-controls">
+          <button id="prevSlide" aria-label="Previous photo">&larr;</button>
+          <div class="slide-meta"><span id="slideCount">01</span><div class="slide-dots" id="slideDots"></div><span>04</span></div>
+          <button id="nextSlide" aria-label="Next photo">&rarr;</button>
+        </div>
+        <p class="slide-caption" id="slideCaption">A moment to keep forever</p>
+      </div>
+    </section>
+
+    <section class="cake-section scrapbook-section section" id="cake">
+      <div class="section-top reveal">
+        <span class="section-kicker">02 / CHAPTER NINETEEN</span>
+        <span class="section-index">13 DECEMBER &bull; D-DAY</span>
+      </div>
+      <div class="section-heading reveal">
+        <h2>This girl is<br>turning <em>19.</em></h2>
+        <p>Ribbons, a birthday song, and the date circled in red for your nineteenth day.</p>
+      </div>
+
+      <div class="scrapbook-canvas reveal">
+        <svg class="sb-ribbon sb-rib-1" viewBox="0 0 80 70" fill="none" aria-hidden="true">
+          <path d="M40 26 C26 10, 8 16, 16 28 C22 36, 36 28, 40 26 Z" stroke="#8f2429" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M40 26 C54 10, 72 16, 64 28 C58 36, 44 28, 40 26 Z" stroke="#8f2429" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M39 27 C34 40, 29 52, 26 63" stroke="#8f2429" stroke-width="2" stroke-linecap="round"/>
+          <path d="M41 27 C47 40, 53 51, 58 61" stroke="#8f2429" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <svg class="sb-ribbon sb-rib-2" viewBox="0 0 80 70" fill="none" aria-hidden="true">
+          <path d="M40 26 C26 10, 8 16, 16 28 C22 36, 36 28, 40 26 Z" stroke="#8f2429" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M40 26 C54 10, 72 16, 64 28 C58 36, 44 28, 40 26 Z" stroke="#8f2429" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M39 27 C34 40, 29 52, 26 63" stroke="#8f2429" stroke-width="2" stroke-linecap="round"/>
+          <path d="M41 27 C47 40, 53 51, 58 61" stroke="#8f2429" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="sb-sparkle sp-1" aria-hidden="true">&#10022;</span>
+        <span class="sb-sparkle sp-2" aria-hidden="true">&#10023;</span>
+        <span class="sb-sparkle sp-3" aria-hidden="true">&#10022;</span>
+
+        <div class="sb-hero-collage">
+          <p class="sb-hand-title">THIS GIRL<br>IS TURNING</p>
+          <div class="sb-19-stage">
+            <div class="sb-big-num" aria-hidden="true">19</div>
+            <div class="sb-cutout-wrap">
+              <div class="sb-party-hat" aria-hidden="true"><span>&#9733;</span></div>
+              <div class="sb-cutout-photo photo-a">
+                <img data-slot="1" src="assets/img1.jpg" alt="Denisha turning 19">
+              </div>
+              <svg class="sb-sketch-cake" viewBox="0 0 240 165" fill="none" aria-label="Birthday cake">
+                <rect x="96" y="18" width="7" height="32" rx="2" fill="#fffaf3" stroke="#2d2424" stroke-width="2.2"/>
+                <path d="M96 26 L103 30 M96 34 L103 38 M96 42 L103 46" stroke="#8f2429" stroke-width="1.8"/>
+                <path class="sb-flame" d="M99.5 4 C104 10, 104 15, 99.5 17 C95 15, 95 10, 99.5 4 Z" fill="#e59a54" stroke="#2d2424" stroke-width="1.6"/>
+                <rect x="137" y="18" width="7" height="32" rx="2" fill="#fffaf3" stroke="#2d2424" stroke-width="2.2"/>
+                <path d="M137 26 L144 30 M137 34 L144 38 M137 42 L144 46" stroke="#8f2429" stroke-width="1.8"/>
+                <path class="sb-flame" d="M140.5 4 C145 10, 145 15, 140.5 17 C136 15, 136 10, 140.5 4 Z" fill="#e59a54" stroke="#2d2424" stroke-width="1.6"/>
+                <rect x="64" y="50" width="112" height="38" rx="10" fill="#fbf6ee" stroke="#2d2424" stroke-width="2.4"/>
+                <path d="M64 64 Q76 76 86 64 T108 64 T130 64 T152 64 T176 64" fill="none" stroke="#2d2424" stroke-width="2.2" stroke-linecap="round"/>
+                <rect x="42" y="88" width="156" height="48" rx="12" fill="#f7efe4" stroke="#2d2424" stroke-width="2.5"/>
+                <path d="M42 104 Q56 118 68 104 T94 104 T120 104 T146 104 T172 104 T198 104" fill="none" stroke="#2d2424" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M98 136 L90 156 L150 156 L142 136 Z" fill="#efe4d6" stroke="#2d2424" stroke-width="2.3"/>
+                <ellipse cx="120" cy="157" rx="44" ry="5" fill="#e5d6c3" stroke="#2d2424" stroke-width="2.2"/>
+                <path d="M120 96 C102 80, 82 88, 92 100 C100 108, 115 99, 120 96 Z" fill="#a82c32" stroke="#68181c" stroke-width="1.8"/>
+                <path d="M120 96 C138 80, 158 88, 148 100 C140 108, 125 99, 120 96 Z" fill="#a82c32" stroke="#68181c" stroke-width="1.8"/>
+                <path d="M119 97 C113 114, 108 130, 104 146" stroke="#8f2429" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M121 97 C127 114, 133 130, 138 146" stroke="#8f2429" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <blockquote class="sb-quote">
+            &ldquo;Having a birthday is like reaching a higher peak on a mountain. Pause to admire the view; reflect on how far you have come.&rdquo;
+            <cite>&mdash; For Denisha &hearts;</cite>
+          </blockquote>
+        </div>
+
+        <div class="sb-audio-card" id="sbAudioCard">
+          <div class="sb-audio-thumb photo-b">
+            <img data-book-slot="cover" src="assetbook/cover.jpg" alt="Birthday song cover">
+          </div>
+          <div class="sb-audio-controls">
+            <div class="sb-audio-meta">
+              <span class="sb-track-title">Denisha&rsquo;s Birthday Song &hearts;</span>
+              <div class="sb-progress-bar" id="sbProgressBar"><span class="sb-progress-fill" id="sbProgressFill"></span></div>
+              <div class="sb-time-row"><span id="sbCurTime">00:00</span><span id="sbDurTime">04:10</span></div>
+            </div>
+            <div class="sb-btn-row">
+              <button type="button" class="sb-ctrl-icon" id="sbReplayBtn" aria-label="Restart song">&#8635;</button>
+              <button type="button" class="sb-ctrl-play" id="sbPlayBtn" aria-label="Play or pause birthday song">&#9654;</button>
+              <button type="button" class="sb-ctrl-icon" id="sbHeartBtn" aria-label="Love track">&hearts;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="sb-bottom-grid">
+          <div class="sb-wavy-portrait-card">
+            <div class="sb-wavy-frame">
+              <svg class="sb-wavy-border" viewBox="0 0 260 300" fill="none" aria-hidden="true">
+                <path d="M130 22 C110 4, 86 12, 98 26 C106 34, 124 25, 130 22 Z" stroke="#8f2429" stroke-width="3.2" fill="#fdf8f2"/>
+                <path d="M130 22 C150 4, 174 12, 162 26 C154 34, 136 25, 130 22 Z" stroke="#8f2429" stroke-width="3.2" fill="#fdf8f2"/>
+                <path d="M128 24 C118 42, 112 58, 108 72" stroke="#8f2429" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M132 24 C142 42, 148 58, 152 72" stroke="#8f2429" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M42 48 Q56 34 72 44 T104 42 T130 40 T156 42 T188 44 Q204 34 218 48 Q232 64 222 82 T224 118 T222 154 T224 190 T222 226 Q230 248 214 260 Q196 272 178 262 T142 264 T106 262 T70 264 Q50 272 38 256 Q26 240 36 220 T34 184 T36 148 T34 112 T36 76 Q28 60 42 48 Z" stroke="#8f2429" stroke-width="3.5" fill="none"/>
+              </svg>
+              <div class="sb-wavy-photo photo-c">
+                <img data-slot="2" src="assets/img2.jpg" alt="Denisha portrait">
+              </div>
+            </div>
+            <p class="sb-script-name">Denisha &hearts;</p>
+          </div>
+
+          <div class="sb-dday-card">
+            <div class="sb-cal-strip">
+              <div class="sb-cal-cell"><span>SAT</span><b>12</b></div>
+              <div class="sb-cal-cell is-dday">
+                <span>SUN</span>
+                <b>13</b>
+                <svg class="sb-hand-circle" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                  <ellipse cx="50" cy="50" rx="38" ry="34" transform="rotate(-8 50 50)" stroke="#5c2a2d" stroke-width="2.2"/>
+                  <ellipse cx="51" cy="49" rx="35" ry="37" transform="rotate(14 51 49)" stroke="#8f2429" stroke-width="1.8"/>
+                </svg>
+                <small>D-day !!</small>
+              </div>
+              <div class="sb-cal-cell"><span>MON</span><b>14</b></div>
+            </div>
+            <div class="sb-invite-details">
+              <h4>19th Birthday Celebration</h4>
+              <p class="sb-invite-date">Sunday, 13 December 2026</p>
+              <p class="sb-invite-copy">With heartfelt gratitude, celebrating the brightest soul and every beautiful year ahead of you.</p>
+              <a class="sb-cta-pill" href="#lovebook">Open Keepsake Book &#8599;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="film-section" id="film">
+      <div class="film-inner">
+        <div class="section-top reveal"><span class="section-kicker">03 / SAY CHEESE</span><span class="section-index">YOUR LITTLE CAMERA</span></div>
+        <div class="film-heading reveal"><h2>Some moments<br>deserve a <em>snapshot.</em></h2><p>Flip through your photos on the tiny screen and press the shutter button to print one.</p></div>
+        <div class="cam-layout">
+          <div class="cam-col">
+            <div class="cam-stage reveal" id="camStage">
+              <div class="cam-tilt" id="camTilt">
+                <div class="print-zone" id="printZone"></div>
+                <div class="cam" id="cam">
+                  <div class="c-body nt"><div class="c-band"><b>DENISHA &hearts;</b></div><i class="c-slot"></i></div>
+                  <div class="c-top nt"><i class="c-flash"></i><i class="c-vf"></i></div>
+                  <button class="c-shutter nt" id="shutterBtn" aria-label="Take a photo"></button>
+                  <div class="c-screen nt" id="camScreen">
+                    <canvas id="camCanvas" width="264" height="192" aria-label="Camera screen showing photos"></canvas>
+                    <div class="c-hud"><span id="camCount">01/04</span><span class="blink">&hearts;</span></div>
+                    <div class="c-flashfx" id="camFlash"></div>
+                  </div>
+                  <div class="c-lens nt"><div class="c-lens2 nt"><div class="c-lens3 nt"><i></i></div></div></div>
+                  <button class="c-btn c-prev nt" id="camPrev" aria-label="Previous photo">&#9664;</button>
+                  <button class="c-btn c-next nt" id="camNext" aria-label="Next photo">&#9654;</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="photo-wall reveal" id="photoWall" aria-label="Pinned photos">
+            <div class="wall-head"><span>PHOTO WALL</span><span id="wallCount">0/6</span></div>
+            <div class="wall-grid" id="wallGrid"></div>
+            <p class="wall-empty" id="wallEmpty">Printed snapshots gather here &hearts;</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="book-section section" id="lovebook">
+      <div class="section-top reveal">
+        <span class="section-kicker">04 / PAGES OF LOVE</span>
+        <span class="section-index">A KEEPSAKE BOOKLET FOR YOU</span>
+      </div>
+      <div class="section-heading reveal">
+        <h2>Chapters written<br>in <em>soft love.</em></h2>
+        <p>Turn the pages one by one or print a physical copy to keep.</p>
+      </div>
+
+      <div class="book-showcase reveal">
+        <div class="book-stage" id="bookStage" data-state="closed">
+          <div class="book-spine-shadow"></div>
+          <div class="book-3d" id="book3d">
+
+            <!-- SHEET 1: Front Cover & Page 01 -->
+            <div class="book-sheet" data-sheet="0" style="--z: 5;">
+              <div class="sheet-face sheet-front cover-front">
+                <div class="cover-border">
+                  <span class="cover-kicker">EDITION I &bull; MADE WITH LOVE</span>
+                  <div class="cover-emblem">&#10086;</div>
+                  <h3>Little Notes<br>of <em>Love</em></h3>
+                  <p class="cover-sub">For Denisha, on her birthday &amp; every day after</p>
+                  <div class="cover-photo-oval">
+                    <img data-book-slot="cover" src="assetbook/cover.jpg" alt="Book Cover">
+                  </div>
+                  <span class="cover-prompt">TAP TO OPEN BOOK &#8599;</span>
+                </div>
+              </div>
+              <div class="sheet-face sheet-back page-left">
+                <div class="page-inner">
+                  <span class="page-folio">01</span>
+                  <div class="book-photo-frame photo-a">
+                    <img data-book-slot="1" src="assetbook/book1.jpg" alt="Book memory 1">
+                  </div>
+                  <p class="book-photo-cap">Where every quiet moment feels like home.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 2: Page 02 & Page 03 -->
+            <div class="book-sheet" data-sheet="1" style="--z: 4;">
+              <div class="sheet-face sheet-front page-right">
+                <div class="page-inner text-page">
+                  <span class="page-folio">02</span>
+                  <span class="chapter-tag">CHAPTER I</span>
+                  <h4>The Way You Shine</h4>
+                  <p>Loving you feels like golden sunlight pouring through an open window on a slow Sunday morning. Effortless, warm, and endlessly comforting.</p>
+                  <p>In a world that rushes past everything, you make me want to pause and remember every single detail.</p>
+                  <div class="page-ornament">&hearts;</div>
+                </div>
+              </div>
+              <div class="sheet-face sheet-back page-left">
+                <div class="page-inner">
+                  <span class="page-folio">03</span>
+                  <div class="book-photo-frame photo-b">
+                    <img data-book-slot="2" src="assetbook/book2.jpg" alt="Book memory 2">
+                  </div>
+                  <p class="book-photo-cap">Your laugh is still my favourite melody.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 3: Page 04 & Page 05 -->
+            <div class="book-sheet" data-sheet="2" style="--z: 3;">
+              <div class="sheet-face sheet-front page-right">
+                <div class="page-inner text-page">
+                  <span class="page-folio">04</span>
+                  <span class="chapter-tag">CHAPTER II</span>
+                  <h4>Little Things I Adore</h4>
+                  <p>It is the gentleness in your voice, the way your eyes light up over small joys, and the kindness you carry wherever you go.</p>
+                  <p>You turn ordinary afternoons into memories I find myself replaying long after the day ends.</p>
+                  <div class="page-ornament">&#10047;</div>
+                </div>
+              </div>
+              <div class="sheet-face sheet-back page-left">
+                <div class="page-inner">
+                  <span class="page-folio">05</span>
+                  <div class="book-photo-frame photo-c">
+                    <img data-book-slot="3" src="assetbook/book3.jpg" alt="Book memory 3">
+                  </div>
+                  <p class="book-photo-cap">Every season looks softer beside you.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 4: Page 06 & Page 07 -->
+            <div class="book-sheet" data-sheet="3" style="--z: 2;">
+              <div class="sheet-face sheet-front page-right">
+                <div class="page-inner text-page">
+                  <span class="page-folio">06</span>
+                  <span class="chapter-tag">CHAPTER III</span>
+                  <h4>My Favourite Promise</h4>
+                  <p>No matter how many birthdays come and go, I hope you always feel cherished, understood, and deeply loved.</p>
+                  <p>Here is to holding hands through every chapter still waiting to be written.</p>
+                  <div class="page-ornament">&#10022;</div>
+                </div>
+              </div>
+              <div class="sheet-face sheet-back page-left">
+                <div class="page-inner">
+                  <span class="page-folio">07</span>
+                  <div class="book-photo-frame photo-d">
+                    <img data-book-slot="4" src="assetbook/book4.jpg" alt="Book memory 4">
+                  </div>
+                  <p class="book-photo-cap">To all the chapters still ahead of us.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SHEET 5: Page 08 & Back Cover -->
+            <div class="book-sheet" data-sheet="4" style="--z: 1;">
+              <div class="sheet-face sheet-front page-right">
+                <div class="page-inner text-page closing-page">
+                  <span class="page-folio">08</span>
+                  <span class="chapter-tag">EPILOGUE</span>
+                  <h4>Always Yours</h4>
+                  <p>Whenever you need a reminder of how much you mean to me, open these pages again.</p>
+                  <p class="book-sign">Forever &amp; always,<br><em>with all my heart &hearts;</em></p>
+                  <button class="close-book-inline" id="closeBookInline" type="button">Close Booklet &#8634;</button>
+                </div>
+              </div>
+              <div class="sheet-face sheet-back cover-back">
+                <div class="cover-border back-border">
+                  <div class="cover-emblem">&hearts;</div>
+                  <p class="back-quote">&ldquo;In all the world, there is no heart for me like yours.&rdquo;</p>
+                  <span class="back-colophon"> FOR DENISHA &bull; 13 DECEMBER</span>
+                  <button class="reopen-btn" id="reopenBookBtn" type="button">Open Again &#8599;</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="book-controls">
+          <button class="book-ctrl-btn" id="bookOpenCloseBtn" type="button">Open Book</button>
+          <div class="book-nav-group">
+            <button class="book-arrow" id="bookPrevBtn" aria-label="Previous page" disabled>&larr;</button>
+            <span class="book-status" id="bookStatus">COVER</span>
+            <button class="book-arrow" id="bookNextBtn" aria-label="Next page">&rarr;</button>
+          </div>
+          <button class="book-print-btn" id="printBookBtn" type="button"><span>&#9113;</span> Print Booklet</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-top reveal"><span class="section-kicker">05 / A NOTE FOR YOU</span><span class="section-index">OPEN WHENEVER YOU NEED A SMILE</span></div>
+      <div class="letter-card reveal">
+        <div class="letter-decoration">&#10086;</div>
+        <p class="letter-to">Dear Denisha,</p>
+        <h2>Some people make<br>the world feel <em>softer.</em></h2>
+        <div class="letter-copy">
+          <p>Dear Bhunti, you are one of those people. I hope you never forget how special you are, how much light you bring into ordinary days, and how deserving you are of every beautiful thing life has to offer.</p>
+          <p>May this year bring you new adventures, peaceful mornings, unexpected happiness, dreams coming true, and countless reasons to smile. Keep being wonderfully, unapologetically you.<br>I LOVE YOU ALOT AND WISHING YOU VERY HAPPY BIRTHDAY!</p>
+        </div>
+        <p class="letter-sign">With lots of love, <span>&hearts;</span></p>
+      </div>
+    </section>
+
+    <section class="wish-section">
+      <div class="wish-content reveal">
+        <span class="section-kicker">06 / MAKE A WISH</span>
+        <div class="wish-star">&#10023;</div>
+        <h2>Your next chapter<br>starts <em>now.</em></h2>
+        <p>Close your eyes, make a wish, and let the universe do its thing.</p>
+        <button class="wish-btn" id="wishBtn">Send a little birthday magic <span>&#10022;</span></button>
+        <div class="wish-message" id="wishMessage">May all the beautiful things find their way to you, Denisha. &hearts;</div>
+      </div>
+    </section>
+  </main>
+
+  <section class="printable-booklet" id="printableBooklet" aria-hidden="true"></section>
+
+  <footer><div class="footer-heart">&hearts;</div><p>Happy Birthday, Denisha.</p><span>THE WORLD IS A LITTLE BRIGHTER WITH YOU IN IT</span></footer>
+  <audio id="bgMusic" loop preload="auto" src="music.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
